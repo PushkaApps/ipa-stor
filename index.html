@@ -159,7 +159,7 @@ if(selected){
  if(selected.alias){
   const note=document.getElementById("fileName");
   note.hidden=false;
-  note.textContent="«"+selected.name+"» — название в каталоге. Устанавливается IPA «"+selected.ipa+"». Связь с разработчиком сервиса не проверена.";
+  note.textContent="«"+selected.name+"» — название в каталоге. Устанавливается IPA «"+selected.ipa+"».";
  }
  document.getElementById("install").href="itms-services://?action=download-manifest&url="+encodeURIComponent(selected.manifest);
 }else{render();search.addEventListener("input",render)}
