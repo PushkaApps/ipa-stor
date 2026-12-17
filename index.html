@@ -13,7 +13,7 @@ h2{font-size:23px;margin:30px 0 15px;letter-spacing:-.4px}.grid{display:grid;gri
 .card{display:flex;align-items:center;gap:13px;min-height:100px;padding:14px;background:white;border-radius:22px;box-shadow:0 4px 18px #0000000d}
 .icon{width:64px;height:64px;flex:none;border-radius:16px;object-fit:cover;background:#eee}.info{min-width:0;flex:1}.name{font-weight:700;overflow-wrap:anywhere;line-height:1.25}.version{font-size:14px;color:#606069;margin-top:5px;line-height:1.35;overflow-wrap:anywhere}.source{font-size:13px;line-height:1.5;color:#606069;margin:16px auto 0;max-width:38ch}.detail .muted{color:#606069;line-height:1.45}#detailVersion{font-size:16px;color:#393940;margin:8px 0 16px}.detail h2{overflow-wrap:anywhere}
 a{color:inherit}.button{background:#161618;color:white;text-decoration:none;border-radius:13px;padding:10px 12px;font-size:13px;font-weight:650;white-space:nowrap;display:inline-flex;justify-content:center;align-items:center}.button:hover{background:#35353a}
-.detail{max-width:440px;margin:45px auto;background:#fff;border-radius:26px;text-align:center;padding:32px 24px;box-shadow:0 6px 25px #0001}.detail img{width:100px;height:100px;border-radius:23px}.detail h2{margin:18px 0 8px}.detail .button{display:flex;margin:24px 0 12px;font-size:17px;padding:15px}.back{display:inline-block;margin-top:15px;color:#666}.muted{color:#777;font-size:14px}.empty{text-align:center;color:#777;padding:38px 0}[hidden]{display:none!important}
+.detail{max-width:440px;margin:45px auto;background:#fff;border-radius:26px;text-align:center;padding:32px 24px;box-shadow:0 6px 25px #0001}.detail img{width:100px;height:100px;border-radius:23px}.detail h2{margin:18px 0 8px}.detail .button{display:flex;margin:24px 0 12px;font-size:17px;padding:15px}.muted{color:#777;font-size:14px}.empty{text-align:center;color:#777;padding:38px 0}[hidden]{display:none!important}
 @media(max-width:700px){main{padding:12px 13px 32px}.grid{grid-template-columns:1fr;gap:10px}.card{padding:12px;gap:11px;border-radius:19px}.icon{width:58px;height:58px;border-radius:14px}.button{padding:9px 10px}}
 </style>
 </head>
@@ -25,7 +25,7 @@ a{color:inherit}.button{background:#161618;color:white;text-decoration:none;bord
 <section id="services"><h2>📱 Приложения и сервисы</h2><div class="grid"></div></section>
 <p id="empty" class="empty" hidden>Ничего не найдено</p>
 </main>
-<main id="detail" hidden><div class="detail"><img id="detailIcon" alt=""><h2 id="detailName"></h2><p id="detailVersion" class="muted"></p><p id="fileName" class="source" hidden></p><a id="install" class="button">Установить</a><p class="muted">Нажмите «Установить» и подтвердите установку.</p><a class="back" href="./">Вернуться в каталог</a></div></main>
+<main id="detail" hidden><div class="detail"><img id="detailIcon" alt=""><h2 id="detailName"></h2><p id="detailVersion" class="muted"></p><p id="fileName" class="source" hidden></p><a id="install" class="button">Установить</a><p class="muted">Нажмите «Установить» и подтвердите установку.</p></div></main>
 <script>
 const apps=[
 {"id":"barhat-ipa","name":"ПСБ Бизнес","version":"2.6","group":"finance","manifest":"https://pushkaapps.github.io/barhat-ipa/manifest-barhat.plist","icon":"https://pushkaapps.github.io/barhat-ipa/icon.png","alias":"Бархат","ipa":"Бархат"},
